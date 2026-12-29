@@ -1,0 +1,9 @@
+/* Opsetu shared core: admin screen touches. WordPress admin styles do the rest. */
+.opsetu-wrap .nav-tab-wrapper { margin-bottom: 16px; }
+.opsetu-wrap .nav-tab:focus-visible, .opsetu-wrap a:focus-visible, .opsetu-wrap button:focus-visible, .opsetu-wrap input:focus-visible, .opsetu-wrap select:focus-visible, .opsetu-wrap textarea:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; box-shadow: none; }
+.opsetu-wrap .description { max-width: 640px; }
+.opsetu-wrap table.widefat td { word-break: break-word; }
+@media (max-width: 782px) { .opsetu-wrap .form-table td input.regular-text { width: 100%; } .opsetu-wrap .nav-tab { margin-bottom: 4px; } }
+.opsetu-wrap .form-table td input[type=number].small-text { width: 9em; max-width: 100%; }
+.opsetu-wrap .form-table td select { width: auto; min-width: 16em; max-width: 100%; }
+@media (max-width: 782px) { .opsetu-wrap .form-table td select { width: 100%; min-width: 0; } .opsetu-wrap .form-table td input[type=number].small-text { width: 9em; max-width: 100%; } }

@@ -1,0 +1,13 @@
+/* Opsetu Shipping & Tracking: pincode check and tracking page. */
+.opsetu-pin { margin: 16px 0; max-width: 420px; }
+.opsetu-pin label { display: block; font-weight: 600; margin-bottom: 6px; }
+.opsetu-pin__row { display: flex; gap: 8px; }
+.opsetu-pin__row input { flex: 1; min-height: 44px; padding: 8px 12px; font: inherit; }
+.opsetu-pin__row button { min-height: 44px; }
+.opsetu-pin__out { margin: 8px 0 0; min-height: 1.4em; }
+.opsetu-pin__out.is-ok,
+.opsetu-pin__out.is-bad { padding-left: 10px; border-left: 4px solid #1f6b48; font-weight: 600; } /* Text keeps the theme's colour, so it reads on light and dark themes; the bar carries the meaning. */
+.opsetu-pin__out.is-bad { border-left-color: #c0392b; }
+.opsetu-track input { display: block; width: 100%; max-width: 420px; min-height: 44px; padding: 8px 12px; font: inherit; }
+.opsetu-track label { display: block; font-weight: 600; margin-bottom: 4px; }
+.opsetu-track__err { padding-left: 10px; border-left: 4px solid #c0392b; font-weight: 600; }
